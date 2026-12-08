@@ -2,6 +2,14 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "2.2.17",
+      "title": "Kokina temaları ve SVG desteği",
+      "changes": [
+        "Online tema doğrulaması SVG görsellerini kabul edecek şekilde düzeltildi.",
+        "Kokina — Klasik Yılbaşı ve Kokina — Modern Kış temaları artık mağazada yüklenebilir."
+      ]
+    },
+    {
       "version": "2.2.16",
       "title": "FLUX bağlantısını parolayla taşı",
       "changes": [
