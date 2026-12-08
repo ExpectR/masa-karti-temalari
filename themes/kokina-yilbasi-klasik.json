@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "id": "kokina-yilbasi-klasik",
+  "cat": "newyear",
+  "n": "Kokina — Klasik Yılbaşı",
+  "version": 1,
+  "bg": "#f7f0e3",
+  "c": "#214b35",
+  "a": "#a52d32",
+  "font": "'Cormorant Garamond',serif",
+  "foil": true,
+  "image": "assets/kokina-yilbasi-klasik.svg",
+  "description": "Krem dokulu kâğıt üzerinde parlak kırmızı kokina meyveleri, koyu yeşil yapraklar, ince altın dallar ve zarif yılbaşı çerçevesi. Noel Baba figürü içermez."
+}
