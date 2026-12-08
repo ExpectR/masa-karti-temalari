@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appId": "masa-karti-atolyesi",
   "launcherProtocol": 1,
-  "version": "2.2.16",
-  "file": "releases/umutcan-2.2.16.html",
-  "sha256": "19fd8b21e32982766d89065d46a102cfe9f2d0555eff416188a4528599820703",
-  "size": 261089,
-  "publishedAt": "2026-11-10T09:33:26+00:00"
+  "version": "2.2.17",
+  "file": "releases/umutcan-2.2.17.html",
+  "sha256": "9a2237c9bfd20eb20ba5017f9d54d684012bdb1bc7984a51bbaec5b194c28fbf",
+  "size": 260973,
+  "publishedAt": "2026-12-08T18:00:00+00:00"
 }
