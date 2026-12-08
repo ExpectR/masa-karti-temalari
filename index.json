@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "app": "Masa Kartı Atölyesi",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-08",
   "themes": [
     {
       "id": "bmw-m-performance",
@@ -162,6 +162,22 @@
       "file": "themes/omur-pharma.json",
       "description": "OPC turuncu-beyaz kurumsal renkleriyle ilaç ve laboratuvar sektörüne özel tasarım.",
       "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "kokina-yilbasi-klasik",
+      "name": "Kokina — Klasik Yılbaşı",
+      "category": "newyear",
+      "version": 1,
+      "file": "themes/kokina-yilbasi-klasik.json",
+      "description": "Krem dokulu zemin, kırmızı kokina meyveleri, koyu yeşil yapraklar ve ince altın detaylar. Noel Baba figürü yok."
+    },
+    {
+      "id": "kokina-yilbasi-modern",
+      "name": "Kokina — Modern Kış",
+      "category": "newyear",
+      "version": 1,
+      "file": "themes/kokina-yilbasi-modern.json",
+      "description": "Fildişi zemin üzerinde asimetrik kokina dalları, kırmızı meyveler, yeşil yapraklar ve minimal altın yıldızlar. Noel Baba figürü yok."
     }
   ],
   "appVersion": "2.2.16"
