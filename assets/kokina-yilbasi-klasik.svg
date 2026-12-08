@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+<defs>
+ <linearGradient id="paper" x2="0.8" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#eee4d2"/></linearGradient>
+ <radialGradient id="berry" cx="32%" cy="25%"><stop stop-color="#ff7770"/><stop offset=".24" stop-color="#d92e36"/><stop offset=".72" stop-color="#a80f22"/><stop offset="1" stop-color="#650d1a"/></radialGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#477b4d"/><stop offset=".5" stop-color="#174b34"/><stop offset="1" stop-color="#092b20"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#8e642c"/><stop offset=".5" stop-color="#e3c47e"/><stop offset="1" stop-color="#9b7139"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+ <g id="leafshape"><path d="M0 0 C-34 -42 -24 -91 28 -112 C43 -62 34 -23 0 0Z" fill="url(#leaf)" stroke="#103827" stroke-width="2"/><path d="M0 -2 Q8 -48 28 -106" fill="none" stroke="#91a978" stroke-width="2" opacity=".75"/><path d="M8 -32 L-9 -53 M15 -54 L-4 -75" stroke="#8ca77b" stroke-width="1.5" opacity=".5"/></g>
+ <g id="berryshape"><circle r="23" fill="url(#berry)"/><ellipse cx="-7" cy="-9" rx="6" ry="3.5" fill="#fff" opacity=".42"/><circle cx="1" cy="1" r="2.3" fill="#74101c" opacity=".5"/></g>
+</defs>
+<rect width="900" height="1200" fill="url(#paper)"/>
+<rect x="30" y="30" width="840" height="1140" rx="10" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<rect x="43" y="43" width="814" height="1114" rx="8" fill="none" stroke="#b99a62" stroke-width="1" opacity=".6"/>
+<g opacity=".18" fill="#b9a27b"><circle cx="120" cy="280" r="2"/><circle cx="740" cy="450" r="2"/><circle cx="180" cy="900" r="2"/><circle cx="650" cy="1040" r="2"/></g>
+<g transform="translate(90 90)">
+ <path d="M0 0 Q110 80 180 190 T360 270" fill="none" stroke="#62472e" stroke-width="7"/>
+ <use href="#leafshape" transform="translate(55 48) rotate(-50) scale(1.1)"/><use href="#leafshape" transform="translate(115 96) rotate(35) scale(1.0)"/>
+ <use href="#leafshape" transform="translate(190 155) rotate(-42) scale(1.12)"/><use href="#leafshape" transform="translate(245 195) rotate(40) scale(.95)"/>
+ <use href="#leafshape" transform="translate(300 240) rotate(-35) scale(1.05)"/>
+ <path d="M90 75 Q130 10 165 -12 M180 160 Q230 75 270 55" fill="none" stroke="url(#gold)" stroke-width="3"/>
+ <use href="#berryshape" transform="translate(88 10)"/><use href="#berryshape" transform="translate(132 35) scale(.9)"/><use href="#berryshape" transform="translate(164 -5) scale(.85)"/><use href="#berryshape" transform="translate(205 82) scale(.95)"/><use href="#berryshape" transform="translate(246 62) scale(.8)"/><use href="#berryshape" transform="translate(272 112) scale(.9)"/>
+</g>
+<g transform="translate(810 1090) rotate(180)">
+ <path d="M0 0 Q-100 -80 -180 -190 T-340 -280" fill="none" stroke="#62472e" stroke-width="7"/>
+ <use href="#leafshape" transform="translate(-50 -45) rotate(45) scale(1.1)"/><use href="#leafshape" transform="translate(-115 -105) rotate(-38) scale(1.0)"/>
+ <use href="#leafshape" transform="translate(-185 -160) rotate(42) scale(1.12)"/><use href="#leafshape" transform="translate(-250 -215) rotate(-40) scale(.95)"/>
+ <use href="#berryshape" transform="translate(-90 -18)"/><use href="#berryshape" transform="translate(-135 -42) scale(.9)"/><use href="#berryshape" transform="translate(-168 -5) scale(.85)"/><use href="#berryshape" transform="translate(-220 -92) scale(.95)"/><use href="#berryshape" transform="translate(-263 -70) scale(.8)"/>
+</g>
+<g fill="url(#gold)"><path d="M720 180 l7 18 19 7 -19 7 -7 18 -7 -18 -19 -7 19 -7Z"/><path d="M175 760 l5 13 14 5 -14 5 -5 13 -5 -13 -14 -5 14 -5Z"/><circle cx="700" cy="740" r="5"/><circle cx="220" cy="1040" r="4"/></g>
+</svg>
