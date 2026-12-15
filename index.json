@@ -4,6 +4,33 @@
   "updatedAt": "2026-12-15T11:30:00Z",
   "themes": [
     {
+      "id": "yilbasi-bay-dag-evi",
+      "name": "Yılbaşı — Karlı Dağ Evi",
+      "category": "newyear",
+      "version": 2,
+      "file": "themes/yilbasi-bay-dag-evi.json",
+      "description": "Yatay 3:2 yılbaşı masa kartı teması.",
+      "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "yilbasi-bayan-pudra-altin",
+      "name": "Yılbaşı — Pudra & Altın",
+      "category": "newyear",
+      "version": 2,
+      "file": "themes/yilbasi-bayan-pudra-altin.json",
+      "description": "Yatay 3:2 yılbaşı masa kartı teması.",
+      "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "yilbasi-bay-buz-gecesi",
+      "name": "Yılbaşı — Buz Gecesi",
+      "category": "newyear",
+      "version": 2,
+      "file": "themes/yilbasi-bay-buz-gecesi.json",
+      "description": "Yatay 3:2 yılbaşı masa kartı teması.",
+      "minAppVersion": "2.0.0"
+    },
+    {
       "id": "yilbasi-bayan-ataturk-cicegi",
       "name": "Yılbaşı — Atatürk Çiçeği & Altın",
       "category": "newyear",
