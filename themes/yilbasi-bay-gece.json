@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "id": "yilbasi-bay-gece",
+  "cat": "bay",
+  "n": "Yılbaşı — Gece & Altın",
+  "bg": "#102c29",
+  "c": "#fff3d4",
+  "a": "#d7b46b",
+  "font": "Montserrat,sans-serif",
+  "foil": false,
+  "em": "",
+  "image": "assets/yilbasi-bay-gece.svg"
+}
