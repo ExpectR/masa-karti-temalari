@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "app": "Masa Kartı Atölyesi",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-15T11:30:00Z",
   "themes": [
     {
       "id": "yilbasi-bayan-ataturk-cicegi",
       "name": "Yılbaşı — Atatürk Çiçeği & Altın",
       "category": "newyear",
-      "version": 1,
+      "version": 2,
       "file": "themes/yilbasi-bayan-ataturk-cicegi.json",
       "description": "Yatay 3:2 yılbaşı masa kartı teması.",
       "minAppVersion": "2.0.0"
@@ -16,7 +16,7 @@
       "id": "yilbasi-bayan-pembe-inci",
       "name": "Yılbaşı — Pembe & İnci",
       "category": "newyear",
-      "version": 1,
+      "version": 2,
       "file": "themes/yilbasi-bayan-pembe-inci.json",
       "description": "Yatay 3:2 yılbaşı masa kartı teması.",
       "minAppVersion": "2.0.0"
@@ -25,7 +25,7 @@
       "id": "yilbasi-bay-gece-gumus",
       "name": "Yılbaşı — Lacivert & Gümüş",
       "category": "newyear",
-      "version": 1,
+      "version": 2,
       "file": "themes/yilbasi-bay-gece-gumus.json",
       "description": "Yatay 3:2 yılbaşı masa kartı teması.",
       "minAppVersion": "2.0.0"
@@ -34,7 +34,7 @@
       "id": "yilbasi-bay-kis-ormani",
       "name": "Yılbaşı — Kış Ormanı & Altın",
       "category": "newyear",
-      "version": 1,
+      "version": 2,
       "file": "themes/yilbasi-bay-kis-ormani.json",
       "description": "Yatay 3:2 yılbaşı masa kartı teması.",
       "minAppVersion": "2.0.0"
