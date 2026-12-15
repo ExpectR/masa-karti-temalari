@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
   "app": "Masa Kartı Atölyesi",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-15",
   "themes": [
+    {
+      "id": "yilbasi-bayan-kokina",
+      "name": "Yılbaşı — Kokina & İnci",
+      "category": "bayan",
+      "version": 1,
+      "file": "themes/yilbasi-bayan-kokina.json",
+      "description": "Fildişi zemin, bordo kokina meyveleri, okaliptüs, şampanya renkli süsler ve zarif altın çerçeve.",
+      "minAppVersion": "2.2.17"
+    },
+    {
+      "id": "yilbasi-bay-gece",
+      "name": "Yılbaşı — Gece & Altın",
+      "category": "bay",
+      "version": 1,
+      "file": "themes/yilbasi-bay-gece.json",
+      "description": "Koyu orman yeşili, altın geometrik çerçeve, çam dalları, kozalak ve yıldızlar.",
+      "minAppVersion": "2.2.17"
+    },
     {
       "id": "bmw-m-performance",
       "name": "BMW M Performance",
