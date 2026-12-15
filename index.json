@@ -7,19 +7,19 @@
       "id": "yilbasi-bayan-kokina",
       "name": "Yılbaşı — Kokina & İnci",
       "category": "bayan",
-      "version": 1,
+      "version": 2,
       "file": "themes/yilbasi-bayan-kokina.json",
       "description": "Fildişi zemin, bordo kokina meyveleri, okaliptüs, şampanya renkli süsler ve zarif altın çerçeve.",
-      "minAppVersion": "2.2.17"
+      "minAppVersion": "2.0.0"
     },
     {
       "id": "yilbasi-bay-gece",
       "name": "Yılbaşı — Gece & Altın",
       "category": "bay",
-      "version": 1,
+      "version": 2,
       "file": "themes/yilbasi-bay-gece.json",
       "description": "Koyu orman yeşili, altın geometrik çerçeve, çam dalları, kozalak ve yıldızlar.",
-      "minAppVersion": "2.2.17"
+      "minAppVersion": "2.0.0"
     },
     {
       "id": "bmw-m-performance",
