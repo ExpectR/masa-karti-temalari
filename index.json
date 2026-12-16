@@ -4,6 +4,51 @@
   "updatedAt": "2026-12-15T11:30:00Z",
   "themes": [
     {
+      "id": "14-subat-minimal-kalp",
+      "name": "14 Şubat — Minimal Kalp",
+      "category": "bayan",
+      "version": 1,
+      "file": "themes/14-subat-minimal-kalp.json",
+      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "14-subat-kirmizi-kurdele",
+      "name": "14 Şubat — Kırmızı Kurdele",
+      "category": "bayan",
+      "version": 1,
+      "file": "themes/14-subat-kirmizi-kurdele.json",
+      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "14-subat-pudra-inci",
+      "name": "14 Şubat — Pudra & İnci",
+      "category": "bayan",
+      "version": 1,
+      "file": "themes/14-subat-pudra-inci.json",
+      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "14-subat-gece-altin",
+      "name": "14 Şubat — Gece & Altın",
+      "category": "bayan",
+      "version": 1,
+      "file": "themes/14-subat-gece-altin.json",
+      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "minAppVersion": "2.0.0"
+    },
+    {
+      "id": "14-subat-gul-bordo",
+      "name": "14 Şubat — Bordo Gül",
+      "category": "bayan",
+      "version": 1,
+      "file": "themes/14-subat-gul-bordo.json",
+      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "minAppVersion": "2.0.0"
+    },
+    {
       "id": "yilbasi-bay-dag-evi",
       "name": "Yılbaşı — Karlı Dağ Evi",
       "category": "newyear",
