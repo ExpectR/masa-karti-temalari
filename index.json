@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
   "app": "Masa Kartı Atölyesi",
-  "updatedAt": "2026-12-15T11:30:00Z",
+  "updatedAt": "2026-12-17T10:07:38Z",
   "themes": [
     {
       "id": "14-subat-minimal-kalp",
       "name": "14 Şubat — Minimal Kalp",
       "category": "bayan",
-      "version": 1,
+      "version": 2,
       "file": "themes/14-subat-minimal-kalp.json",
-      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "description": "Yatay 3:2, fotoğraf görünümünde 14 Şubat teması. Krem kâğıt üzerinde küçük seramik kalp.",
       "minAppVersion": "2.0.0"
     },
     {
       "id": "14-subat-kirmizi-kurdele",
       "name": "14 Şubat — Kırmızı Kurdele",
       "category": "bayan",
-      "version": 1,
+      "version": 2,
       "file": "themes/14-subat-kirmizi-kurdele.json",
-      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "description": "Yatay 3:2, fotoğraf görünümünde 14 Şubat teması. Krem kâğıt üzerinde kırmızı saten kurdele.",
       "minAppVersion": "2.0.0"
     },
     {
       "id": "14-subat-pudra-inci",
       "name": "14 Şubat — Pudra & İnci",
       "category": "bayan",
-      "version": 1,
+      "version": 2,
       "file": "themes/14-subat-pudra-inci.json",
-      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "description": "Yatay 3:2, fotoğraf görünümünde 14 Şubat teması. Pudra ipeği ve doğal inciler.",
       "minAppVersion": "2.0.0"
     },
     {
       "id": "14-subat-gece-altin",
       "name": "14 Şubat — Gece & Altın",
       "category": "bayan",
-      "version": 1,
+      "version": 2,
       "file": "themes/14-subat-gece-altin.json",
-      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "description": "Yatay 3:2, fotoğraf görünümünde 14 Şubat teması. Kömür tonlu taş üzerinde fırçalanmış altın kalp.",
       "minAppVersion": "2.0.0"
     },
     {
       "id": "14-subat-gul-bordo",
       "name": "14 Şubat — Bordo Gül",
       "category": "bayan",
-      "version": 1,
+      "version": 2,
       "file": "themes/14-subat-gul-bordo.json",
-      "description": "14 Şubat Sevgililer Günü, yatay 3:2 vektör masa kartı.",
+      "description": "Yatay 3:2, fotoğraf görünümünde 14 Şubat teması. Bordo güller ve fildişi dokulu kâğıt.",
       "minAppVersion": "2.0.0"
     },
     {
